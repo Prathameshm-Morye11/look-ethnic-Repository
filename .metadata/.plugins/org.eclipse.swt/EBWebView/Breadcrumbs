@@ -1,0 +1,63 @@
+1:41:27 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:41:27 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+1:41:27 Microsoft.Shutdown.TabStripModel.CloseTabs
+1:41:27 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:41:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:41:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:41:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:41:27 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:41:27 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:41:27 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+1:41:27 Tab19 RenderProcessGone
+1:41:27 Microsoft.UnloadController.ClearUnloadState
+1:41:27 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:41:27 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:41:27 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:41:27 Microsoft.UnloadController.ClearUnloadState
+1:41:27 Browser19 Close Tab19 at 0
+1:41:27 Tab19 WebContentsDestroyed
+1:41:27 Microsoft.UnloadController.TabStripEmpty
+1:41:27 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:41:27 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:41:27 Microsoft.Shutdown.OnWindowClosing
+1:41:27 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:41:27 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:41:27 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:41:27 Widget Closed: BrowserFrame
+1:41:27 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:41:27 Microsoft.Shutdown.OnWindowClosing
+1:41:27 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:41:27 Microsoft.Browser_Removed
+1:41:54 Microsoft.NewBrowser_Popup
+1:41:54 Microsoft.BrowserList.AddBrowser
+1:41:54 Browser20 Insert active Tab20 at 0
+1:41:54 Tab20 StartNav159 #auto_toplevel
+1:41:54 Tab20 StartNav160 #typed
+1:41:54 Tab20 StartNav161 #typed
+1:41:54 Tab20 FinishNav159
+1:41:54 Tab20 PageLoad
+1:41:54 Tab20 FinishNav160
+1:41:54 Tab20 PageLoad
+1:41:54 Tab20 FinishNav161
+1:41:54 Tab20 PageLoad
+1:42:19 Tab20 StartNav162 #typed
+1:42:19 Tab20 FinishNav162
+1:42:19 Tab20 PageLoad
+1:42:22 Tab20 StartNav163 #typed
+1:42:22 Tab20 FinishNav163
+1:42:22 Tab20 PageLoad
+1:42:25 Tab20 StartNav164 #typed
+1:42:25 Tab20 FinishNav164
+1:42:25 Tab20 PageLoad
+1:42:26 Tab20 StartNav165 #typed
+1:42:26 Tab20 FinishNav165
+1:42:26 Tab20 PageLoad
+1:42:26 Tab20 StartNav166 #typed
+1:42:26 Tab20 FinishNav166
+1:42:26 Tab20 PageLoad
+1:42:30 Tab20 StartNav167 #typed
+1:42:30 Tab20 FinishNav167
+1:42:30 Tab20 PageLoad
+1:42:44 Tab20 StartNav168 #typed
+1:42:44 Tab20 FinishNav168
+1:42:44 Tab20 PageLoad

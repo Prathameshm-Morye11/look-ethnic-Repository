@@ -1,0 +1,45 @@
+package com.look.ethnic.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.look.ethnic.bean.UserLoginReqBean;
+import com.look.ethnic.bean.VendorReqBean;
+import com.look.ethnic.entity.Users;
+import com.look.ethnic.service.UserService;
+import com.look.ethnic.service.VendorService;
+
+@RestController
+@RequestMapping("/VendorController")
+public class VendorController {
+	
+	@Autowired
+	private UserService userService;
+	
+	@Autowired
+	private VendorService vendorService;
+
+	@PostMapping("/approveVendor")
+	public Users approveVendor(@RequestBody VendorReqBean requestData) {
+		
+		Users req_user = validateUser(requestData.getReq_user_id());
+		return null;
+		
+	}
+	
+	public Users validateUser(String username) throws IllegalAccessException {
+
+		Users user = userService.findByCode(username);
+		if (user == null) {
+			throw new IllegalAccessException("Invalid in_user_id");
+		}
+
+		return user;
+	}
+
+
+
+}
